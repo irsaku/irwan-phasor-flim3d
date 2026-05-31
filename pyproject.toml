@@ -1,0 +1,6 @@
+[project]
+name = "irwan-phasor-flim3d"
+version = "0.1.0"
+description = "3D phasor FLIM for EA-TD characterization"
+requires-python = ">=3.10"
+dependencies = ["numpy","matplotlib","scipy"]
